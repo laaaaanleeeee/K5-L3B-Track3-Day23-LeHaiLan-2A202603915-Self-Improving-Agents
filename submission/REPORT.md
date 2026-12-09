@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Chốt trước khi có ứng viên và trước mọi lượt val, để kết quả val không chi phối tiêu chuẩn. `min_net_gain` = 4: trên 40 cặp, b − c ≥ 4 tương ứng ≥ +10 pp, đủ lớn hơn dao động vài bài giữa các lượt. `max_broken` = 2: cho phép tối đa 2 bài bị làm hỏng để mức tăng ròng không che lỗi hồi quy diện rộng. `max_protected_broken` = 0 và `max_critical` = 0 (cố định): không được làm hỏng bài protected hay gây lỗi nghiêm trọng. `max_token_increase_pct` = 20: thay đổi chỉ là vài câu chỉ dẫn, nên Δtoken > 20 % nghĩa là đang "cải thiện" bằng cách nhồi context. `require_significance` = false, `alpha` = 0,10: với n = 40, McNemar có lực thấp nên không bắt buộc p < alpha, nhưng vẫn báo p và CI 90 % để đánh giá độ chắc chắn. `smoke_required` = 3 (cố định). |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
